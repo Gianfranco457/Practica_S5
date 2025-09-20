@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EJERCICIOS_C#", "EJERCICIOS_C#\EJERCICIOS_C#.csproj", "{D2CDC7A7-9C6E-4431-B40C-6454997D4C7F}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "EJERCICIOS_Py", "EJERCICIOS_Py\EJERCICIOS_Py.pyproj", "{0AE21F9F-147C-44BA-B091-DBCBEA40F433}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D2CDC7A7-9C6E-4431-B40C-6454997D4C7F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D2CDC7A7-9C6E-4431-B40C-6454997D4C7F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D2CDC7A7-9C6E-4431-B40C-6454997D4C7F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D2CDC7A7-9C6E-4431-B40C-6454997D4C7F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0AE21F9F-147C-44BA-B091-DBCBEA40F433}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0AE21F9F-147C-44BA-B091-DBCBEA40F433}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4D1D81E1-E17B-4146-BD2D-C50753500C8A}
+	EndGlobalSection
+EndGlobal

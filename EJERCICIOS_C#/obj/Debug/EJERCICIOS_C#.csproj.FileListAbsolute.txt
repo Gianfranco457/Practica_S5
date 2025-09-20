@@ -1,0 +1,7 @@
+C:\Users\gianf\OneDrive\Escritorio\Practica_s5\Practica\EJERCICIOS_C#\bin\Debug\EJERCICIOS_C#.exe.config
+C:\Users\gianf\OneDrive\Escritorio\Practica_s5\Practica\EJERCICIOS_C#\bin\Debug\EJERCICIOS_C#.exe
+C:\Users\gianf\OneDrive\Escritorio\Practica_s5\Practica\EJERCICIOS_C#\bin\Debug\EJERCICIOS_C#.pdb
+C:\Users\gianf\OneDrive\Escritorio\Practica_s5\Practica\EJERCICIOS_C#\obj\Debug\EJERCICIOS_C#.csproj.AssemblyReference.cache
+C:\Users\gianf\OneDrive\Escritorio\Practica_s5\Practica\EJERCICIOS_C#\obj\Debug\EJERCICIOS_C#.csproj.CoreCompileInputs.cache
+C:\Users\gianf\OneDrive\Escritorio\Practica_s5\Practica\EJERCICIOS_C#\obj\Debug\EJERCICIOS_C#.exe
+C:\Users\gianf\OneDrive\Escritorio\Practica_s5\Practica\EJERCICIOS_C#\obj\Debug\EJERCICIOS_C#.pdb
